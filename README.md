@@ -27,10 +27,6 @@ segmentation/
 │   └── Data3.csv
 ├── notebook/
 │   └── rfm_customer_segmentation.ipynb
-├── src/
-│   └── utils.py            # plotting, k-selection, and cluster-naming helpers
-├── tests/
-│   └── test_pipeline.py    # sanity checks on cleaning & clustering
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
